@@ -53,7 +53,7 @@ No external libraries are required.
 ## ▶️ How to Run
 
 ```bash
-python day01_mood_logger.py
+python daily_mood_logger.py
 ```
 
 Make sure the file is located in your current working directory.
